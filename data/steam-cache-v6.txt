@@ -1,4 +1,4 @@
-#2026-12-25
+#2026-12-26
 BIRD 2.14 ready.
 Table master6:
 2a07:8880:2::/48     unicast [twds_steam_v6 2026-12-22] * (100) [AS16509i]
@@ -800,7 +800,7 @@ Table master6:
 	BGP.community: (7578,99) (7578,2999) (18041,1000) (18041,2003) (18041,10000) (65500,10000)
 	BGP.ext_community: (rt, 7578, 10) (rt, 7578, 55) (rt, 7578, 99) (rt, 7578, 2999) (rt, 18041, 10000) (ro, 7578, 2900)
 	BGP.large_community: (1, 1, 1)
-2401:c900:3000::/40  unicast [twds_steam_v6 02:11:31.391] * (100) [AS36351i]
+2401:c900:3000::/40  unicast [twds_steam_v6 2026-12-25] * (100) [AS36351i]
 	via 2405:a640::1 on eth0
 	Type: BGP univ
 	BGP.origin: IGP
@@ -2591,6 +2591,16 @@ Table master6:
 	BGP.community: (7578,91) (7578,99) (7578,699) (18041,1000) (18041,2003) (18041,10000) (65500,10000) (65500,10100)
 	BGP.ext_community: (rt, 7578, 10) (rt, 7578, 55) (rt, 7578, 99) (rt, 7578, 699) (rt, 18041, 10000) (ro, 7578, 600)
 	BGP.large_community: (7578, 600, 1)
+2602:2a3:12::/48     unicast [twds_steam_v6 21:44:37.464] * (100) [AS47778i]
+	via 2405:a640::1 on eth0
+	Type: BGP univ
+	BGP.origin: IGP
+	BGP.as_path: 18041 47778
+	BGP.next_hop: 2405:a640::1 fe80::428f:9d03:e81f:a67c
+	BGP.local_pref: 100
+	BGP.community: (18041,1000) (18041,2003) (18041,10000) (47778,121) (47778,130) (47778,140)
+	BGP.ext_community: (rt, 18041, 10000)
+	BGP.large_community: (47778, 0, 0) (47778, 9, 7720) (47778, 101, 38855) (47778, 200, 305) (47778, 201, 308) (47778, 210, 305) (47778, 210, 308)
 2631:80:1e00::/48    unicast [twds_steam_v6 2026-12-22] * (100) [AS801i]
 	via 2405:a640::1 on eth0
 	Type: BGP univ
@@ -3573,15 +3583,6 @@ Table master6:
 	BGP.aggregator: 10.8.80.129 AS4206745000
 	BGP.community: (18041,1000) (18041,2003) (18041,10001)
 	BGP.ext_community: (rt, 18041, 10001) (rt, 18041, 38855)
-2600:f0f0:c116::/48  unicast [twds_steam_v6 21:17:11.923] * (100) [AS16509i]
-	via 2405:a640::1 on eth0
-	Type: BGP univ
-	BGP.origin: IGP
-	BGP.as_path: 18041 16509
-	BGP.next_hop: 2405:a640::1 fe80::428f:9d03:e81f:a67c
-	BGP.local_pref: 100
-	BGP.community: (18041,1000) (18041,2003) (18041,10000)
-	BGP.ext_community: (rt, 18041, 10000)
 2001:df0:59c0::/48   unicast [twds_steam_v6 2026-06-21] * (100) [AS8075i]
 	via 2405:a640::1 on eth0
 	Type: BGP univ
@@ -3600,7 +3601,7 @@ Table master6:
 	BGP.local_pref: 100
 	BGP.community: (0,17408) (0,18046) (18041,1000) (18041,2003) (18041,10002)
 	BGP.ext_community: (rt, 18041, 10002)
-2a06:9f81:5702::/48  unicast [twds_steam_v6 03:35:57.290] * (100) [AS51089i]
+2a06:9f81:5702::/48  unicast [twds_steam_v6 2026-12-25] * (100) [AS51089i]
 	via 2405:a640::1 on eth0
 	Type: BGP univ
 	BGP.origin: IGP
@@ -11503,16 +11504,6 @@ Table master6:
 	BGP.local_pref: 100
 	BGP.community: (15412,603) (15412,622) (15412,703) (15412,1311) (18041,1000) (18041,2003) (18041,10000) (38855,18041) (45903,40021) (45903,40031)
 	BGP.ext_community: (rt, 18041, 10000) (unknown 0x4, 18041, 1133903872) (generic, 0x97c70100, 0x4679)
-2a06:1281:40e0::/44  unicast [twds_steam_v6 16:46:33.982] * (100) [AS214731i]
-	via 2405:a640::1 on eth0
-	Type: BGP univ
-	BGP.origin: IGP
-	BGP.as_path: 18041 137409 9516 49304 4743 209554 214731
-	BGP.next_hop: 2405:a640::1 fe80::428f:9d03:e81f:a67c
-	BGP.local_pref: 100
-	BGP.community: (0,6939) (0,9678) (0,17408) (0,20940) (18041,1000) (18041,2003) (18041,10001)
-	BGP.ext_community: (rt, 7578, 10) (rt, 7578, 55) (rt, 7578, 99) (rt, 7578, 1799) (rt, 18041, 10001) (ro, 7578, 1700)
-	BGP.large_community: (137409, 137409, 137409)
 2001:1a40:10c8::/47  unicast [twds_steam_v6 2026-12-23] * (100) [AS5416i]
 	via 2405:a640::1 on eth0
 	Type: BGP univ
@@ -13323,7 +13314,7 @@ Table master6:
 	BGP.local_pref: 100
 	BGP.community: (0,17408) (0,18046) (18041,1000) (18041,2003) (18041,10002)
 	BGP.ext_community: (rt, 18041, 10002)
-2600:f0f0:c13d::/48  unicast [twds_steam_v6 21:18:02.536] * (100) [AS16509i]
+2600:f0f0:c13d::/48  unicast [twds_steam_v6 01:17:54.011] * (100) [AS16509i]
 	via 2405:a640::1 on eth0
 	Type: BGP univ
 	BGP.origin: IGP
@@ -15251,7 +15242,7 @@ Table master6:
 	BGP.local_pref: 100
 	BGP.community: (0,17408) (0,18046) (9924,30) (9924,240) (9924,431) (18041,1000) (18041,2003) (18041,10002)
 	BGP.ext_community: (rt, 18041, 10002)
-2a0c:c9c2:1::/48     unicast [twds_steam_v6 03:47:22.683] * (100) [AS202414?]
+2a0c:c9c2:1::/48     unicast [twds_steam_v6 2026-12-25] * (100) [AS202414?]
 	via 2405:a640::1 on eth0
 	Type: BGP univ
 	BGP.origin: Incomplete
@@ -15931,7 +15922,7 @@ Table master6:
 	BGP.community: (7578,91) (7578,99) (7578,1300) (7578,1399) (18041,1000) (18041,2003) (18041,10000) (65500,10000) (65500,10100)
 	BGP.ext_community: (rt, 7578, 10) (rt, 7578, 55) (rt, 7578, 99) (rt, 7578, 1399) (rt, 18041, 10000) (ro, 7578, 1300) (generic, 0x30b0000, 0x3e8)
 	BGP.large_community: (7578, 1300, 1) (137409, 99, 98)
-2001:df6:fdc0::/48   unicast [twds_steam_v6 2026-12-24] * (100) [AS154646i]
+2001:df6:fdc0::/48   unicast [twds_steam_v6 22:17:58.202] * (100) [AS154646i]
 	via 2405:a640::1 on eth0
 	Type: BGP univ
 	BGP.origin: IGP
@@ -22071,7 +22062,7 @@ Table master6:
 	BGP.community: (7578,99) (7578,999) (18041,1000) (18041,2003) (18041,10000) (65500,10000)
 	BGP.ext_community: (rt, 7578, 10) (rt, 7578, 55) (rt, 7578, 99) (rt, 7578, 999) (rt, 18041, 10000) (ro, 7578, 900)
 	BGP.large_community: (7578, 900, 3) (137409, 0, 2) (209554, 3, 1)
-2a0c:c9c0::/48       unicast [twds_steam_v6 03:47:22.683] * (100) [AS202414?]
+2a0c:c9c0::/48       unicast [twds_steam_v6 2026-12-25] * (100) [AS202414?]
 	via 2405:a640::1 on eth0
 	Type: BGP univ
 	BGP.origin: Incomplete
@@ -24405,7 +24396,7 @@ Table master6:
 	BGP.local_pref: 100
 	BGP.community: (0,17408) (0,18046) (18041,1000) (18041,2003) (18041,10002)
 	BGP.ext_community: (rt, 18041, 10002)
-2a09:b280:ffb0::/48  unicast [twds_steam_v6 2026-11-25] * (100) [AS210025i]
+2a09:b280:ffb0::/48  unicast [twds_steam_v6 01:00:10.121] * (100) [AS210025i]
 	via 2405:a640::1 on eth0
 	Type: BGP univ
 	BGP.origin: IGP
@@ -24587,15 +24578,6 @@ Table master6:
 	BGP.aggregator: 172.17.1.6 AS5416
 	BGP.community: (15412,602) (15412,621) (15412,703) (15412,1551) (18041,1000) (18041,2003) (18041,10000) (38855,18041)
 	BGP.ext_community: (rt, 18041, 10000) (unknown 0x4, 18041, 1133903872) (generic, 0x97c70100, 0x4679)
-2409:8750:ffd0::/47  unicast [twds_steam_v6 2026-11-05] * (100) [AS56047?]
-	via 2405:a640::1 on eth0
-	Type: BGP univ
-	BGP.origin: Incomplete
-	BGP.as_path: 18041 58807 9808 56047
-	BGP.next_hop: 2405:a640::1 fe80::428f:9d03:e81f:a67c
-	BGP.local_pref: 100
-	BGP.community: (18041,1000) (18041,2003) (18041,10001)
-	BGP.ext_community: (rt, 18041, 10001)
 2401:af20:f03c::/48  unicast [twds_steam_v6 2026-12-04] * (100) [AS208223i]
 	via 2405:a640::1 on eth0
 	Type: BGP univ
@@ -25398,7 +25380,7 @@ Table master6:
 	BGP.aggregator: 10.52.174.10 AS4200301015
 	BGP.community: (18041,1000) (18041,2003) (18041,10001)
 	BGP.ext_community: (rt, 18041, 10001) (rt, 18041, 38855)
-2402:6880:5000::/48  unicast [twds_steam_v6 2026-11-12] * (100) [AS63989i]
+2402:6880:5000::/48  unicast [twds_steam_v6 22:02:19.145] * (100) [AS63989i]
 	via 2405:a640::1 on eth0
 	Type: BGP univ
 	BGP.origin: IGP
@@ -26075,16 +26057,6 @@ Table master6:
 	BGP.local_pref: 100
 	BGP.community: (15412,603) (15412,621) (15412,703) (15412,1331) (18041,1000) (18041,2003) (18041,10000) (38855,18041)
 	BGP.ext_community: (rt, 18041, 10000) (unknown 0x4, 18041, 1133903872) (generic, 0x97c70100, 0x4679)
-2a0a:6040:7dff::/48  unicast [twds_steam_v6 2026-11-24] * (100) [AS51087i]
-	via 2405:a640::1 on eth0
-	Type: BGP univ
-	BGP.origin: IGP
-	BGP.as_path: 18041 137409 9312 3204 51087
-	BGP.next_hop: 2405:a640::1 fe80::428f:9d03:e81f:a67c
-	BGP.local_pref: 100
-	BGP.community: (0,6939) (0,9678) (0,17408) (0,20940) (18041,1000) (18041,2003) (18041,10001)
-	BGP.ext_community: (rt, 7578, 10) (rt, 7578, 55) (rt, 7578, 99) (rt, 7578, 1799) (rt, 18041, 10001) (ro, 7578, 1700)
-	BGP.large_community: (7578, 1700, 2) (137409, 0, 806)
 2607:5d00:1::/48     unicast [twds_steam_v6 2026-08-24] * (100) [AS53587i]
 	via 2405:a640::1 on eth0
 	Type: BGP univ
@@ -26428,7 +26400,7 @@ Table master6:
 	BGP.community: (7578,91) (7578,99) (7578,1300) (7578,1399) (18041,1000) (18041,2003) (18041,10000) (65500,10000) (65500,10100)
 	BGP.ext_community: (rt, 7578, 10) (rt, 7578, 55) (rt, 7578, 99) (rt, 7578, 1399) (rt, 18041, 10000) (ro, 7578, 1300) (generic, 0x30b0000, 0x3e8)
 	BGP.large_community: (7578, 1300, 1) (137409, 99, 98)
-2a09:3f00:7000::/40  unicast [twds_steam_v6 20:57:48.365] * (100) [AS212085i]
+2a09:3f00:7000::/40  unicast [twds_steam_v6 00:15:15.568] * (100) [AS212085i]
 	via 2405:a640::1 on eth0
 	Type: BGP univ
 	BGP.origin: IGP
@@ -27326,7 +27298,7 @@ Table master6:
 	BGP.atomic_aggr: 
 	BGP.community: (18041,1000) (18041,2003) (18041,10001)
 	BGP.ext_community: (rt, 18041, 10001)
-2a06:9f81:5700::/40  unicast [twds_steam_v6 03:35:57.493] * (100) [AS51089i]
+2a06:9f81:5700::/40  unicast [twds_steam_v6 2026-12-25] * (100) [AS51089i]
 	via 2405:a640::1 on eth0
 	Type: BGP univ
 	BGP.origin: IGP
@@ -28954,7 +28926,7 @@ Table master6:
 	BGP.local_pref: 100
 	BGP.community: (0,17408) (0,18046) (18041,1000) (18041,2003) (18041,10002)
 	BGP.ext_community: (rt, 18041, 10002)
-2a0d:2587:7fca::/48  unicast [twds_steam_v6 15:24:29.909] * (100) [AS212483i]
+2a0d:2587:7fca::/48  unicast [twds_steam_v6 23:20:29.503] * (100) [AS212483i]
 	via 2405:a640::1 on eth0
 	Type: BGP univ
 	BGP.origin: IGP
@@ -35200,6 +35172,15 @@ Table master6:
 	BGP.community: (7578,91) (7578,99) (7578,800) (7578,899) (18041,1000) (18041,2003) (18041,10000) (65500,10000) (65500,10100)
 	BGP.ext_community: (rt, 7578, 10) (rt, 7578, 55) (rt, 7578, 99) (rt, 7578, 899) (rt, 18041, 10000) (ro, 7578, 800)
 	BGP.large_community: (7578, 800, 1) (137409, 99, 98)
+2600:f0f0:c11c::/48  unicast [twds_steam_v6 01:14:25.191] * (100) [AS16509i]
+	via 2405:a640::1 on eth0
+	Type: BGP univ
+	BGP.origin: IGP
+	BGP.as_path: 18041 16509
+	BGP.next_hop: 2405:a640::1 fe80::428f:9d03:e81f:a67c
+	BGP.local_pref: 100
+	BGP.community: (18041,1000) (18041,2003) (18041,10001)
+	BGP.ext_community: (rt, 18041, 10001)
 2a02:e980:111::/48   unicast [twds_steam_v6 2026-08-15] * (100) [AS19551i]
 	via 2405:a640::1 on eth0
 	Type: BGP univ
@@ -37332,7 +37313,7 @@ Table master6:
 	BGP.community: (13335,10027) (13335,10162) (13335,19000) (13335,20510) (13335,20520) (13335,40000) (13335,40100) (18041,1000) (18041,2003) (18041,10001)
 	BGP.ext_community: (rt, 18041, 10001)
 	BGP.large_community: (13335, 27420, 25)
-2a13:b487:1331::/48  unicast [twds_steam_v6 2026-11-25] * (100) [AS212164i]
+2a13:b487:1331::/48  unicast [twds_steam_v6 00:19:02.173] * (100) [AS212164i]
 	via 2405:a640::1 on eth0
 	Type: BGP univ
 	BGP.origin: IGP
@@ -39129,16 +39110,6 @@ Table master6:
 	BGP.aggregator: 10.34.2.215 AS13335
 	BGP.community: (13335,10080) (18041,1000) (18041,2003) (18041,10001)
 	BGP.ext_community: (rt, 18041, 10001)
-2a06:a005:75a::/48   unicast [twds_steam_v6 21:00:06.832] * (100) [AS211358i]
-	via 2405:a640::1 on eth0
-	Type: BGP univ
-	BGP.origin: IGP
-	BGP.as_path: 18041 137409 49127 200132 211358 211358
-	BGP.next_hop: 2405:a640::1 fe80::428f:9d03:e81f:a67c
-	BGP.local_pref: 100
-	BGP.community: (7578,99) (7578,1399) (18041,1000) (18041,2003) (18041,10000) (49127,2002) (65500,10000)
-	BGP.ext_community: (rt, 7578, 10) (rt, 7578, 55) (rt, 7578, 99) (rt, 7578, 1399) (rt, 18041, 10000) (ro, 7578, 1300) (generic, 0x30b0000, 0x3e8) (generic, 0x30b0000, 0xbfe7)
-	BGP.large_community: (7578, 1300, 6) (49127, 4, 80000) (49127, 4, 80031) (49127, 5, 80000) (49127, 5, 80031) (200132, 0, 2) (211358, 0, 0) (211358, 0, 4) (211358, 0, 211358) (211358, 4, 1000)
 2a00:f28:4f8::/46    unicast [twds_steam_v6 2026-12-23] * (100) [AS15802?]
 	via 2405:a640::1 on eth0
 	Type: BGP univ
@@ -41375,7 +41346,7 @@ Table master6:
 	BGP.local_pref: 100
 	BGP.community: (15412,602) (15412,621) (15412,703) (15412,1551) (18041,1000) (18041,2003) (18041,10000) (38855,18041)
 	BGP.ext_community: (rt, 18041, 10000) (unknown 0x4, 18041, 1133903872) (generic, 0x97c70100, 0x4679)
-2001:67c:2c1c::/48   unicast [twds_steam_v6 2026-12-22] * (100) [AS214759i]
+2001:67c:2c1c::/48   unicast [twds_steam_v6 00:17:19.138] * (100) [AS214759i]
 	via 2405:a640::1 on eth0
 	Type: BGP univ
 	BGP.origin: IGP
@@ -44510,7 +44481,7 @@ Table master6:
 	BGP.local_pref: 100
 	BGP.community: (18041,1000) (18041,2003) (18041,10000)
 	BGP.ext_community: (rt, 18041, 10000)
-2a0a:6040:7d00::/48  unicast [twds_steam_v6 2026-11-25] * (100) [AS51087i]
+2a0a:6040:7d00::/48  unicast [twds_steam_v6 01:00:41.129] * (100) [AS51087i]
 	via 2405:a640::1 on eth0
 	Type: BGP univ
 	BGP.origin: IGP
@@ -46734,16 +46705,6 @@ Table master6:
 	BGP.aggregator: 172.17.1.6 AS5416
 	BGP.community: (15412,602) (15412,621) (15412,703) (15412,1551) (18041,1000) (18041,2003) (18041,10000) (38855,18041)
 	BGP.ext_community: (rt, 18041, 10000) (unknown 0x4, 18041, 1133903872) (generic, 0x97c70100, 0x4679)
-2a0f:5707:fa00::/48  unicast [twds_steam_v6 2026-11-24] * (100) [AS51087i]
-	via 2405:a640::1 on eth0
-	Type: BGP univ
-	BGP.origin: IGP
-	BGP.as_path: 18041 137409 9312 3204 51087
-	BGP.next_hop: 2405:a640::1 fe80::428f:9d03:e81f:a67c
-	BGP.local_pref: 100
-	BGP.community: (0,6939) (0,9678) (0,17408) (0,20940) (18041,1000) (18041,2003) (18041,10001)
-	BGP.ext_community: (rt, 7578, 10) (rt, 7578, 55) (rt, 7578, 99) (rt, 7578, 1799) (rt, 18041, 10001) (ro, 7578, 1700)
-	BGP.large_community: (7578, 1700, 2) (137409, 0, 806)
 2a0a:9606:d001::/48  unicast [twds_steam_v6 2026-12-19] * (100) [AS137409i]
 	via 2405:a640::1 on eth0
 	Type: BGP univ
@@ -46858,7 +46819,7 @@ Table master6:
 	BGP.local_pref: 100
 	BGP.community: (18041,1000) (18041,2002)
 	BGP.large_community: (207705, 10000, 52) (207705, 10001, 158)
-2a06:98c0:1c54::/48  unicast [twds_steam_v6 08:45:39.668] * (100) [AS13335i]
+2a06:98c0:1c54::/48  unicast [twds_steam_v6 08:45:39.669] * (100) [AS13335i]
 	via 2405:a640::1 on eth0
 	Type: BGP univ
 	BGP.origin: IGP
@@ -47391,7 +47352,7 @@ Table master6:
 	BGP.local_pref: 100
 	BGP.community: (0,17408) (0,18046) (18041,1000) (18041,2003) (18041,10002)
 	BGP.ext_community: (rt, 18041, 10002)
-2a13:b487:1330::/48  unicast [twds_steam_v6 2026-11-25] * (100) [AS212164i]
+2a13:b487:1330::/48  unicast [twds_steam_v6 00:19:02.384] * (100) [AS212164i]
 	via 2405:a640::1 on eth0
 	Type: BGP univ
 	BGP.origin: IGP
@@ -47654,7 +47615,7 @@ Table master6:
 	BGP.aggregator: 172.17.1.6 AS5416
 	BGP.community: (15412,602) (15412,621) (15412,703) (15412,1551) (18041,1000) (18041,2003) (18041,10000) (38855,18041)
 	BGP.ext_community: (rt, 18041, 10000) (unknown 0x4, 18041, 1133903872) (generic, 0x97c70100, 0x4679)
-2a12:e540::/32       unicast [twds_steam_v6 2026-11-12] * (100) [AS204928i]
+2a12:e540::/32       unicast [twds_steam_v6 22:03:01.467] * (100) [AS204928i]
 	via 2405:a640::1 on eth0
 	Type: BGP univ
 	BGP.origin: IGP
@@ -48228,16 +48189,6 @@ Table master6:
 	BGP.local_pref: 100
 	BGP.community: (15412,604) (15412,621) (15412,703) (15412,1432) (18041,1000) (18041,2003) (18041,10000) (38855,18041)
 	BGP.ext_community: (rt, 18041, 10000) (unknown 0x4, 18041, 1133903872) (generic, 0x97c70100, 0x4679)
-2a0d:3dc1:c9e0::/48  unicast [twds_steam_v6 21:20:07.575] * (100) [AS210312i]
-	via 2405:a640::1 on eth0
-	Type: BGP univ
-	BGP.origin: IGP
-	BGP.as_path: 18041 137409 49127 8283 4601 210312
-	BGP.next_hop: 2405:a640::1 fe80::428f:9d03:e81f:a67c
-	BGP.local_pref: 100
-	BGP.community: (7578,99) (7578,1399) (18041,1000) (18041,2003) (18041,10000) (49127,2002) (65500,10000)
-	BGP.ext_community: (rt, 7578, 10) (rt, 7578, 55) (rt, 7578, 99) (rt, 7578, 1399) (rt, 18041, 10000) (ro, 7578, 1300) (generic, 0x30b0000, 0x3e8) (generic, 0x30b0000, 0xbfe7)
-	BGP.large_community: (4492, 64700, 1337) (4601, 64700, 1337) (7578, 1300, 6) (8283, 0, 2) (49127, 4, 80000) (49127, 4, 80031) (49127, 5, 80000) (49127, 5, 80031) (210312, 64700, 1337)
 2620:149:1405::/48   unicast [twds_steam_v6 2026-12-11] * (100) [AS714i]
 	via 2405:a640::1 on eth0
 	Type: BGP univ
@@ -48841,7 +48792,7 @@ Table master6:
 	BGP.local_pref: 100
 	BGP.community: (15412,603) (15412,622) (15412,703) (15412,1311) (18041,1000) (18041,2003) (18041,10000) (38855,18041)
 	BGP.ext_community: (rt, 18041, 10000) (unknown 0x4, 18041, 1133903872) (generic, 0x97c70100, 0x4679)
-2a0e:aa00:110::/44   unicast [twds_steam_v6 03:35:57.493] * (100) [AS41378i]
+2a0e:aa00:110::/44   unicast [twds_steam_v6 2026-12-25] * (100) [AS41378i]
 	via 2405:a640::1 on eth0
 	Type: BGP univ
 	BGP.origin: IGP
@@ -49814,7 +49765,7 @@ Table master6:
 	BGP.community: (7578,99) (7578,1099) (18041,1000) (18041,2003) (18041,10000) (65500,1099) (65500,10000) (65500,10100)
 	BGP.ext_community: (rt, 7578, 10) (rt, 7578, 55) (rt, 7578, 99) (rt, 7578, 1099) (rt, 18041, 10000) (ro, 7578, 1000) (generic, 0x30b0000, 0x3e8)
 	BGP.large_community: (7578, 1000, 4)
-2a0c:c9c0::/29       unicast [twds_steam_v6 03:47:22.478] * (100) [AS202414i]
+2a0c:c9c0::/29       unicast [twds_steam_v6 2026-12-25] * (100) [AS202414i]
 	via 2405:a640::1 on eth0
 	Type: BGP univ
 	BGP.origin: IGP
@@ -51278,7 +51229,7 @@ Table master6:
 	BGP.community: (7578,99) (7578,1199) (18041,1000) (18041,2003) (18041,10000) (65500,1199) (65500,10000) (65500,10100)
 	BGP.ext_community: (rt, 7578, 10) (rt, 7578, 55) (rt, 7578, 99) (rt, 7578, 1199) (rt, 18041, 10000) (ro, 7578, 1100) (generic, 0x30b0000, 0x3e8)
 	BGP.large_community: (7578, 1100, 1) (7578, 1100, 5)
-2a0e:aa07:e038::/48  unicast [twds_steam_v6 03:35:57.493] * (100) [AS61350i]
+2a0e:aa07:e038::/48  unicast [twds_steam_v6 2026-12-25] * (100) [AS61350i]
 	via 2405:a640::1 on eth0
 	Type: BGP univ
 	BGP.origin: IGP
@@ -51951,16 +51902,6 @@ Table master6:
 	BGP.local_pref: 100
 	BGP.community: (15412,602) (15412,621) (15412,703) (15412,1551) (18041,1000) (18041,2003) (18041,10000) (38855,18041)
 	BGP.ext_community: (rt, 18041, 10000) (rt, 36992, 36992) (unknown 0x4, 18041, 1133903872) (generic, 0x97c70100, 0x4679)
-2a05:b0c6:5006::/48  unicast [twds_steam_v6 21:00:06.832] * (100) [AS211358i]
-	via 2405:a640::1 on eth0
-	Type: BGP univ
-	BGP.origin: IGP
-	BGP.as_path: 18041 137409 49127 200132 211358 211358
-	BGP.next_hop: 2405:a640::1 fe80::428f:9d03:e81f:a67c
-	BGP.local_pref: 100
-	BGP.community: (7578,99) (7578,1399) (18041,1000) (18041,2003) (18041,10000) (49127,2002) (65500,10000)
-	BGP.ext_community: (rt, 7578, 10) (rt, 7578, 55) (rt, 7578, 99) (rt, 7578, 1399) (rt, 18041, 10000) (ro, 7578, 1300) (generic, 0x30b0000, 0x3e8) (generic, 0x30b0000, 0xbfe7)
-	BGP.large_community: (7578, 1300, 6) (49127, 4, 80000) (49127, 4, 80031) (49127, 5, 80000) (49127, 5, 80031) (200132, 0, 2) (211358, 0, 0) (211358, 0, 4) (211358, 0, 211358) (211358, 4, 1000)
 2405:e180:e000::/36  unicast [twds_steam_v6 2026-12-18] * (100) [AS134143i]
 	via 2405:a640::1 on eth0
 	Type: BGP univ
@@ -54713,7 +54654,7 @@ Table master6:
 	BGP.aggregator: 10.52.139.1 AS4200303002
 	BGP.community: (18041,1000) (18041,2003) (18041,10001)
 	BGP.ext_community: (rt, 18041, 10001) (rt, 18041, 38855)
-2001:df7:2f40::/48   unicast [twds_steam_v6 2026-12-13] * (100) [AS154753i]
+2001:df7:2f40::/48   unicast [twds_steam_v6 23:08:34.292] * (100) [AS154753i]
 	via 2405:a640::1 on eth0
 	Type: BGP univ
 	BGP.origin: IGP
@@ -55236,16 +55177,6 @@ Table master6:
 	BGP.local_pref: 100
 	BGP.community: (18041,1000) (18041,2003) (18041,10000)
 	BGP.ext_community: (rt, 18041, 10000)
-2a06:1281:4050::/44  unicast [twds_steam_v6 16:46:33.982] * (100) [AS214731i]
-	via 2405:a640::1 on eth0
-	Type: BGP univ
-	BGP.origin: IGP
-	BGP.as_path: 18041 137409 9516 49304 4743 209554 214731
-	BGP.next_hop: 2405:a640::1 fe80::428f:9d03:e81f:a67c
-	BGP.local_pref: 100
-	BGP.community: (0,6939) (0,9678) (0,17408) (0,20940) (18041,1000) (18041,2003) (18041,10001)
-	BGP.ext_community: (rt, 7578, 10) (rt, 7578, 55) (rt, 7578, 99) (rt, 7578, 1799) (rt, 18041, 10001) (ro, 7578, 1700)
-	BGP.large_community: (137409, 137409, 137409)
 2001:1a40:1782::/47  unicast [twds_steam_v6 2026-12-23] * (100) [AS5416i]
 	via 2405:a640::1 on eth0
 	Type: BGP univ
@@ -56787,7 +56718,7 @@ Table master6:
 	BGP.local_pref: 100
 	BGP.community: (18041,1000) (18041,2003) (18041,10000)
 	BGP.ext_community: (rt, 18041, 10000)
-2401:c900:2e00::/40  unicast [twds_steam_v6 02:11:36.474] * (100) [AS36351i]
+2401:c900:2e00::/40  unicast [twds_steam_v6 2026-12-25] * (100) [AS36351i]
 	via 2405:a640::1 on eth0
 	Type: BGP univ
 	BGP.origin: IGP
@@ -58658,7 +58589,7 @@ Table master6:
 	BGP.community: (7578,91) (7578,99) (7578,1300) (7578,1399) (18041,1000) (18041,2003) (18041,10000) (65500,10000) (65500,10100)
 	BGP.ext_community: (rt, 7578, 10) (rt, 7578, 55) (rt, 7578, 99) (rt, 7578, 1399) (rt, 18041, 10000) (ro, 7578, 1300) (generic, 0x30b0000, 0x3e8)
 	BGP.large_community: (7578, 1300, 1) (137409, 99, 98)
-2602:2a3:3::/48      unicast [twds_steam_v6 18:42:28.120] * (100) [AS47778i]
+2602:2a3:3::/48      unicast [twds_steam_v6 00:09:23.528] * (100) [AS47778i]
 	via 2405:a640::1 on eth0
 	Type: BGP univ
 	BGP.origin: IGP
@@ -58807,7 +58738,7 @@ Table master6:
 	BGP.aggregator: 172.17.1.6 AS5416
 	BGP.community: (15412,602) (15412,621) (15412,703) (15412,1551) (18041,1000) (18041,2003) (18041,10000) (38855,18041)
 	BGP.ext_community: (rt, 18041, 10000) (unknown 0x4, 18041, 1133903872) (generic, 0x97c70100, 0x4679)
-2a14:c380:1800::/40  unicast [twds_steam_v6 20:57:48.365] * (100) [AS212085i]
+2a14:c380:1800::/40  unicast [twds_steam_v6 00:15:15.568] * (100) [AS212085i]
 	via 2405:a640::1 on eth0
 	Type: BGP univ
 	BGP.origin: IGP
@@ -60737,16 +60668,6 @@ Table master6:
 	BGP.local_pref: 100
 	BGP.community: (0,17408) (0,18046) (18041,1000) (18041,2003) (18041,10002)
 	BGP.ext_community: (rt, 18041, 10002)
-2a01:e281:ad80::/44  unicast [twds_steam_v6 16:46:33.982] * (100) [AS214731i]
-	via 2405:a640::1 on eth0
-	Type: BGP univ
-	BGP.origin: IGP
-	BGP.as_path: 18041 137409 9516 49304 4743 209554 214731
-	BGP.next_hop: 2405:a640::1 fe80::428f:9d03:e81f:a67c
-	BGP.local_pref: 100
-	BGP.community: (0,6939) (0,9678) (0,17408) (0,20940) (18041,1000) (18041,2003) (18041,10001)
-	BGP.ext_community: (rt, 7578, 10) (rt, 7578, 55) (rt, 7578, 99) (rt, 7578, 1799) (rt, 18041, 10001) (ro, 7578, 1700)
-	BGP.large_community: (137409, 137409, 137409)
 2607:f8b0:4004::/48  unicast [twds_steam_v6 2026-06-18] * (100) [AS15169i]
 	via 2405:a640::1 on eth0
 	Type: BGP univ
@@ -61817,7 +61738,7 @@ Table master6:
 	BGP.local_pref: 100
 	BGP.community: (18041,1000) (18041,2003) (18041,10000)
 	BGP.ext_community: (rt, 18041, 10000)
-2001:df6:4ec0::/48   unicast [twds_steam_v6 2026-12-13] * (100) [AS154362i]
+2001:df6:4ec0::/48   unicast [twds_steam_v6 23:08:34.292] * (100) [AS154362i]
 	via 2405:a640::1 on eth0
 	Type: BGP univ
 	BGP.origin: IGP
@@ -62518,15 +62439,15 @@ Table master6:
 	BGP.aggregator: 172.17.1.6 AS5416
 	BGP.community: (15412,602) (15412,621) (15412,703) (15412,1551) (18041,1000) (18041,2003) (18041,10000) (38855,18041)
 	BGP.ext_community: (rt, 18041, 10000) (unknown 0x4, 18041, 1133903872) (generic, 0x97c70100, 0x4679)
-2600:f0f0:c117::/48  unicast [twds_steam_v6 21:15:42.788] * (100) [AS16509i]
+2600:f0f0:c117::/48  unicast [twds_steam_v6 01:15:24.713] * (100) [AS16509i]
 	via 2405:a640::1 on eth0
 	Type: BGP univ
 	BGP.origin: IGP
 	BGP.as_path: 18041 16509
 	BGP.next_hop: 2405:a640::1 fe80::428f:9d03:e81f:a67c
 	BGP.local_pref: 100
-	BGP.community: (18041,1000) (18041,2003) (18041,10001)
-	BGP.ext_community: (rt, 18041, 10001)
+	BGP.community: (18041,1000) (18041,2003) (18041,10000)
+	BGP.ext_community: (rt, 18041, 10000)
 2600:1901:4022::/48  unicast [twds_steam_v6 2026-06-18] * (100) [AS396982i]
 	via 2405:a640::1 on eth0
 	Type: BGP univ
@@ -62834,7 +62755,7 @@ Table master6:
 	BGP.local_pref: 100
 	BGP.community: (15412,603) (15412,621) (15412,703) (15412,1331) (18041,1000) (18041,2003) (18041,10000) (38855,18041)
 	BGP.ext_community: (rt, 18041, 10000) (unknown 0x4, 18041, 1133903872) (generic, 0x97c70100, 0x4679)
-2a06:9f81:5701::/48  unicast [twds_steam_v6 03:35:57.493] * (100) [AS210110i]
+2a06:9f81:5701::/48  unicast [twds_steam_v6 2026-12-25] * (100) [AS210110i]
 	via 2405:a640::1 on eth0
 	Type: BGP univ
 	BGP.origin: IGP
@@ -63847,6 +63768,16 @@ Table master6:
 	BGP.local_pref: 100
 	BGP.community: (18041,1000) (18041,2003) (18041,10000)
 	BGP.ext_community: (rt, 18041, 10000)
+2a0d:3dc1:c9f9::/48  unicast [twds_steam_v6 01:30:02.177] * (100) [AS210312i]
+	via 2405:a640::1 on eth0
+	Type: BGP univ
+	BGP.origin: IGP
+	BGP.as_path: 18041 137409 49127 8283 4601 210312
+	BGP.next_hop: 2405:a640::1 fe80::428f:9d03:e81f:a67c
+	BGP.local_pref: 100
+	BGP.community: (7578,99) (7578,1399) (18041,1000) (18041,2003) (18041,10000) (49127,2002) (65500,10000)
+	BGP.ext_community: (rt, 7578, 10) (rt, 7578, 55) (rt, 7578, 99) (rt, 7578, 1399) (rt, 18041, 10000) (ro, 7578, 1300) (generic, 0x30b0000, 0x3e8) (generic, 0x30b0000, 0xbfe7)
+	BGP.large_community: (4492, 64700, 1337) (4601, 64700, 1337) (7578, 1300, 6) (8283, 0, 2) (49127, 4, 80000) (49127, 4, 80031) (49127, 5, 80000) (49127, 5, 80031) (210312, 64700, 1337)
 2a0c:9a40:95c8::/48  unicast [twds_steam_v6 16:58:16.290] * (100) [AS203314i]
 	via 2405:a640::1 on eth0
 	Type: BGP univ
@@ -64208,7 +64139,7 @@ Table master6:
 	BGP.local_pref: 100
 	BGP.community: (18041,1000) (18041,2003) (18041,10000)
 	BGP.ext_community: (rt, 18041, 10000)
-2a13:9500:a8::/48    unicast [twds_steam_v6 03:42:36.939] * (100) [AS215142i]
+2a13:9500:a8::/48    unicast [twds_steam_v6 2026-12-25] * (100) [AS215142i]
 	via 2405:a640::1 on eth0
 	Type: BGP univ
 	BGP.origin: IGP
@@ -64278,7 +64209,7 @@ Table master6:
 	BGP.aggregator: 0.160.0.214 AS13335
 	BGP.community: (13335,10080) (18041,1000) (18041,2003) (18041,10000)
 	BGP.ext_community: (rt, 18041, 10000)
-2a0e:aa00:aa00::/48  unicast [twds_steam_v6 03:35:57.493] * (100) [AS41378i]
+2a0e:aa00:aa00::/48  unicast [twds_steam_v6 2026-12-25] * (100) [AS41378i]
 	via 2405:a640::1 on eth0
 	Type: BGP univ
 	BGP.origin: IGP
@@ -64853,15 +64784,15 @@ Table master6:
 	BGP.community: (7578,99) (7578,199) (18041,1000) (18041,2003) (18041,10000) (65500,199) (65500,10000) (65500,10100)
 	BGP.ext_community: (rt, 7578, 10) (rt, 7578, 55) (rt, 7578, 99) (rt, 7578, 199) (rt, 18041, 10000) (ro, 7578, 100)
 	BGP.large_community: (7578, 100, 3)
-2600:f0f0:c125::/48  unicast [twds_steam_v6 21:26:32.697] * (100) [AS16509i]
+2600:f0f0:c125::/48  unicast [twds_steam_v6 01:26:38.396] * (100) [AS16509i]
 	via 2405:a640::1 on eth0
 	Type: BGP univ
 	BGP.origin: IGP
 	BGP.as_path: 18041 16509
 	BGP.next_hop: 2405:a640::1 fe80::428f:9d03:e81f:a67c
 	BGP.local_pref: 100
-	BGP.community: (18041,1000) (18041,2003) (18041,10000)
-	BGP.ext_community: (rt, 18041, 10000)
+	BGP.community: (18041,1000) (18041,2003) (18041,10001)
+	BGP.ext_community: (rt, 18041, 10001)
 2404:b9c0:30::/44    unicast [twds_steam_v6 2026-12-14] * (100) [AS137409i]
 	via 2405:a640::1 on eth0
 	Type: BGP univ
@@ -68211,7 +68142,7 @@ Table master6:
 	BGP.local_pref: 100
 	BGP.community: (18041,1000) (18041,2003) (18041,10000)
 	BGP.ext_community: (rt, 18041, 10000)
-2a0a:6040:c770::/44  unicast [twds_steam_v6 2026-12-22] * (100) [AS212164i]
+2a0a:6040:c770::/44  unicast [twds_steam_v6 00:37:40.568] * (100) [AS212164i]
 	via 2405:a640::1 on eth0
 	Type: BGP univ
 	BGP.origin: IGP
@@ -70197,15 +70128,6 @@ Table master6:
 	BGP.local_pref: 100
 	BGP.community: (18041,1000) (18041,2003) (18041,10001)
 	BGP.ext_community: (rt, 18041, 10001) (rt, 18041, 38855)
-2600:f0f0:c13e::/48  unicast [twds_steam_v6 21:13:30.638] * (100) [AS16509i]
-	via 2405:a640::1 on eth0
-	Type: BGP univ
-	BGP.origin: IGP
-	BGP.as_path: 18041 16509
-	BGP.next_hop: 2405:a640::1 fe80::428f:9d03:e81f:a67c
-	BGP.local_pref: 100
-	BGP.community: (18041,1000) (18041,2003) (18041,10000)
-	BGP.ext_community: (rt, 18041, 10000)
 2a0f:6284:3302::/48  unicast [twds_steam_v6 2026-12-03] * (100) [AS135120i]
 	via 2405:a640::1 on eth0
 	Type: BGP univ
@@ -71958,14 +71880,6 @@ Table master6:
 	BGP.local_pref: 100
 	BGP.community: (4,11500) (15412,604) (15412,622) (15412,703) (15412,1414) (15802,11011) (15802,11012) (15802,11109) (15802,11110) (18041,1000) (18041,2003) (18041,10000) (31898,12012) (31898,13001) (38855,18041)
 	BGP.ext_community: (rt, 18041, 10000) (unknown 0x4, 18041, 1133903872) (generic, 0x97c70100, 0x4679)
-2a12:3fc2:dfdd::/48  unicast [twds_steam_v6 21:27:08.612] (100) [AS208223i]
-	via 2405:a640::1 on eth0
-	Type: BGP univ
-	BGP.origin: IGP
-	BGP.as_path: 18041 208223 208223 208223 208223
-	BGP.next_hop: 2405:a640::1 fe80::428f:9d03:e81f:a67c
-	BGP.local_pref: 100
-	BGP.community: (174,140) (18041,1000) (18041,2002) (18041,15412) (18041,29001)
 2001:1a40:106e::/47  unicast [twds_steam_v6 2026-12-23] * (100) [AS5416i]
 	via 2405:a640::1 on eth0
 	Type: BGP univ
@@ -72078,7 +71992,7 @@ Table master6:
 	BGP.local_pref: 100
 	BGP.community: (18041,1000) (18041,2003) (18041,10001)
 	BGP.ext_community: (rt, 18041, 10001)
-2a0e:aa00:120::/44   unicast [twds_steam_v6 03:35:57.493] * (100) [AS41378i]
+2a0e:aa00:120::/44   unicast [twds_steam_v6 2026-12-25] * (100) [AS41378i]
 	via 2405:a640::1 on eth0
 	Type: BGP univ
 	BGP.origin: IGP
@@ -72670,16 +72584,6 @@ Table master6:
 	BGP.aggregator: 10.52.176.1 AS4209688010
 	BGP.community: (18041,1000) (18041,2003) (18041,10001)
 	BGP.ext_community: (rt, 18041, 10001) (rt, 18041, 38855)
-2a14:c380:270::/44   unicast [twds_steam_v6 21:00:06.832] * (100) [AS211358i]
-	via 2405:a640::1 on eth0
-	Type: BGP univ
-	BGP.origin: IGP
-	BGP.as_path: 18041 137409 49127 200132 211358 211358
-	BGP.next_hop: 2405:a640::1 fe80::428f:9d03:e81f:a67c
-	BGP.local_pref: 100
-	BGP.community: (7578,99) (7578,1399) (18041,1000) (18041,2003) (18041,10000) (49127,2002) (65500,10000)
-	BGP.ext_community: (rt, 7578, 10) (rt, 7578, 55) (rt, 7578, 99) (rt, 7578, 1399) (rt, 18041, 10000) (ro, 7578, 1300) (generic, 0x30b0000, 0x3e8) (generic, 0x30b0000, 0xbfe7)
-	BGP.large_community: (7578, 1300, 6) (49127, 4, 80000) (49127, 4, 80031) (49127, 5, 80000) (49127, 5, 80031) (200132, 0, 2) (211358, 0, 0) (211358, 0, 4) (211358, 0, 211358) (211358, 4, 1000)
 2602:f988:83::/48    unicast [twds_steam_v6 16:32:18.237] * (100) [AS63150i]
 	via 2405:a640::1 on eth0
 	Type: BGP univ
@@ -72719,7 +72623,7 @@ Table master6:
 	BGP.local_pref: 100
 	BGP.community: (15412,604) (15412,621) (15412,703) (15412,1432) (18041,1000) (18041,2003) (18041,10000) (38855,18041)
 	BGP.ext_community: (rt, 18041, 10000) (unknown 0x4, 18041, 1133903872) (generic, 0x97c70100, 0x4679)
-2a0f:5707:fa10::/48  unicast [twds_steam_v6 2026-11-25] * (100) [AS51087i]
+2a0f:5707:fa10::/48  unicast [twds_steam_v6 01:00:41.129] * (100) [AS51087i]
 	via 2405:a640::1 on eth0
 	Type: BGP univ
 	BGP.origin: IGP
@@ -73122,7 +73026,7 @@ Table master6:
 	BGP.community: (7578,99) (7578,1699) (18041,1000) (18041,2003) (18041,10000) (65500,1699) (65500,10000) (65500,10100)
 	BGP.ext_community: (rt, 7578, 10) (rt, 7578, 55) (rt, 7578, 99) (rt, 7578, 1699) (rt, 18041, 10000) (ro, 7578, 1600)
 	BGP.large_community: (7578, 1600, 4)
-2a14:7581:a000::/40  unicast [twds_steam_v6 03:09:16.564] * (100) [AS201345i]
+2a14:7581:a000::/40  unicast [twds_steam_v6 2026-12-25] * (100) [AS201345i]
 	via 2405:a640::1 on eth0
 	Type: BGP univ
 	BGP.origin: IGP
@@ -75328,7 +75232,7 @@ Table master6:
 	BGP.aggregator: 172.17.1.6 AS5416
 	BGP.community: (15412,602) (15412,621) (15412,703) (15412,1551) (18041,1000) (18041,2003) (18041,10000) (38855,18041)
 	BGP.ext_community: (rt, 18041, 10000) (unknown 0x4, 18041, 1133903872) (generic, 0x97c70100, 0x4679)
-2a0f:5707:fa11::/48  unicast [twds_steam_v6 2026-11-04] * (100) [AS51087i]
+2a0f:5707:fa11::/48  unicast [twds_steam_v6 01:00:40.657] * (100) [AS51087i]
 	via 2405:a640::1 on eth0
 	Type: BGP univ
 	BGP.origin: IGP
@@ -78741,15 +78645,6 @@ Table master6:
 	BGP.aggregator: 172.17.1.6 AS5416
 	BGP.community: (15412,602) (15412,621) (15412,703) (15412,1551) (18041,1000) (18041,2003) (18041,10000) (38855,18041)
 	BGP.ext_community: (rt, 18041, 10000) (unknown 0x4, 18041, 1133903872) (generic, 0x97c70100, 0x4679)
-2620:18d:d1::/48     unicast [twds_steam_v6 2026-12-21] * (100) [AS2687i]
-	via 2405:a640::1 on eth0
-	Type: BGP univ
-	BGP.origin: IGP
-	BGP.as_path: 18041 2687
-	BGP.next_hop: 2405:a640::1 fe80::428f:9d03:e81f:a67c
-	BGP.local_pref: 100
-	BGP.community: (18041,1000) (18041,2003) (18041,10001)
-	BGP.ext_community: (rt, 18041, 10001)
 2a0f:2747:f000::/48  unicast [twds_steam_v6 2026-12-18] * (100) [AS137409i]
 	via 2405:a640::1 on eth0
 	Type: BGP univ
@@ -83624,16 +83519,6 @@ Table master6:
 	BGP.community: (7578,99) (7578,1099) (18041,1000) (18041,2003) (18041,10000) (65500,1099) (65500,10000) (65500,10100)
 	BGP.ext_community: (rt, 7578, 10) (rt, 7578, 55) (rt, 7578, 99) (rt, 7578, 1099) (rt, 18041, 10000) (ro, 7578, 1000) (generic, 0x30b0000, 0x3e8)
 	BGP.large_community: (7578, 1000, 4)
-2a14:7581:c0b0::/44  unicast [twds_steam_v6 2026-12-23] * (100) [AS214731i]
-	via 2405:a640::1 on eth0
-	Type: BGP univ
-	BGP.origin: IGP
-	BGP.as_path: 18041 24482 216211 214731
-	BGP.next_hop: 2405:a640::1 fe80::428f:9d03:e81f:a67c
-	BGP.local_pref: 100
-	BGP.community: (0,7713) (0,10099) (18041,1000) (18041,2003) (18041,10001)
-	BGP.ext_community: (rt, 18041, 10001)
-	BGP.large_community: (24115, 103, 7713) (55518, 103, 7713) (216211, 0, 1) (216211, 11, 3) (216211, 103, 6939)
 2402:7500:a62::/48   unicast [twds_steam_v6 2026-12-04] * (100) [AS24158i]
 	via 2405:a640::1 on eth0
 	Type: BGP univ
@@ -84286,7 +84171,7 @@ Table master6:
 	BGP.community: (7578,99) (7578,1299) (18041,1000) (18041,2003) (18041,10000) (65500,1299) (65500,10000) (65500,10100)
 	BGP.ext_community: (rt, 7578, 10) (rt, 7578, 55) (rt, 7578, 99) (rt, 7578, 1299) (rt, 18041, 10000) (ro, 7578, 1200) (generic, 0x30b0000, 0x3e8)
 	BGP.large_community: (7578, 1200, 5)
-2a0c:c9c2:aa::/48    unicast [twds_steam_v6 03:47:22.683] * (100) [AS202414?]
+2a0c:c9c2:aa::/48    unicast [twds_steam_v6 2026-12-25] * (100) [AS202414?]
 	via 2405:a640::1 on eth0
 	Type: BGP univ
 	BGP.origin: Incomplete
@@ -91185,7 +91070,7 @@ Table master6:
 	BGP.local_pref: 100
 	BGP.community: (15412,604) (15412,622) (15412,703) (15412,1414) (15802,11201) (18041,1000) (18041,2003) (18041,10000) (38855,18041)
 	BGP.ext_community: (rt, 18041, 10000) (unknown 0x4, 18041, 1133903872) (generic, 0x97c70100, 0x4679)
-2604:a840:500::/40   unicast [twds_steam_v6 03:19:40.649] * (100) [AS8888i]
+2604:a840:500::/40   unicast [twds_steam_v6 2026-12-25] * (100) [AS8888i]
 	via 2405:a640::1 on eth0
 	Type: BGP univ
 	BGP.origin: IGP
